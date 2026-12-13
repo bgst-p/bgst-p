@@ -4,11 +4,7 @@ See me more -> https://bgst-p.github.io/
 
 <div align="center">
 
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com? font=Fira+Code&weight=700&size=32&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&height=70&lines=Hi%2C+I'm+Bagas+Satria+Pambudi+%F0%9F%91%8B;Full-Stack+Web+Developer" alt="Typing SVG" />
-  </a>
-</div>
+<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0D1117,100:161B22&height=160&section=header&text=Bagas%20Satria%20Pambudi&fontSize=36&fontColor=58A6FF&animation=fadeIn&fontAlignY=42&desc=Full-Stack%20Web%20Developer&descSize=17&descColor=C9D1D9&descAlignY=65" width="100%" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Developer;PHP+%E2%80%A2+Laravel+%E2%80%A2+Livewire+%E2%80%A2+React;Bootstrap+5+%E2%80%A2+MySQL+%E2%80%A2+JavaScript;Exploring+Rust+%26+TypeScript)](https://git.io/typing-svg)
 
