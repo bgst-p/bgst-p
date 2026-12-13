@@ -4,13 +4,15 @@ See me more -> https://bgst-p.github.io/
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0969DA,100:58A6FF&height=180&section=header&text=Bagas%20Satria%20Pambudi&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Web%20Developer&descSize=18&descAlignY=55" width="100%" />
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com? font=Fira+Code&weight=700&size=32&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&height=70&lines=Hi%2C+I'm+Bagas+Satria+Pambudi+%F0%9F%91%8B;Full-Stack+Web+Developer" alt="Typing SVG" />
+  </a>
+</div>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Developer;PHP+%E2%80%A2+Laravel+%E2%80%A2+Livewire+%E2%80%A2+React;Bootstrap+5+%E2%80%A2+MySQL+%E2%80%A2+JavaScript;Exploring+Rust+%26+TypeScript)](https://git.io/typing-svg)
 
 <br>
-
-**Full-Stack Web Developer from Indonesia 🇮🇩**
 
 Building clean, reliable web applications, information systems,  
 and responsive user interfaces for real-world needs.
@@ -21,7 +23,7 @@ and responsive user interfaces for real-world needs.
 
 ### 👨‍💻 About Me
 
-- 🎓 **Informatics Graduate (S.Kom)** — Universitas Tiga Serangkai
+- 🎓 **Informatics Graduate (B.Comp.Sc.)** — Tiga Serangkai University
 - 💻 **Core Focus:** Full-stack web development with **Laravel, Livewire, React, Bootstrap 5,** and **MySQL**
 - 🌱 **Currently Exploring:** Systems programming and backend services in **Rust** & **TypeScript**
 - 🚀 **Experience:** Built web-based academic information systems and digitalized MSME (*UMKM*) promotional websites
