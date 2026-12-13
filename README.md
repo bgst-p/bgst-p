@@ -1,7 +1,3 @@
-### Hi, I'm bgst, Wellcome to my profile..
-Feel free to find what you'r lookin for here..~~ <br>
-See me more -> https://bgst-p.github.io/
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,50:0969DA,100:2EA043&height=180&section=header&text=Bagas%20Satria%20Pambudi&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Web%20Developer&descSize=18&descAlignY=55" width="100%" />
@@ -22,7 +18,7 @@ and responsive user interfaces for real-world needs.
 - 🎓 **Informatics Graduate (B.Comp.Sc.)** — Tiga Serangkai University
 - 💻 **Core Focus:** Full-stack web development with **Laravel, Livewire, React, Bootstrap 5,** and **MySQL**
 - 🌱 **Currently Exploring:** Systems programming and backend services in **Rust** & **TypeScript**
-- 🚀 **Experience:** Built web-based academic information systems and digitalized MSME (*UMKM*) promotional websites
+- 🚀 **Experience:** Built web-based information systems and digitalized bussiness into promotional websites
 
 ---
 
