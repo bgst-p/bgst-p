@@ -30,6 +30,10 @@ and responsive user interfaces for real-world needs.
 
 <br>
 
+<img src="https://skillicons.dev/icons?i=html,css,php,js,ts,rust," />
+
+<br>
+
 <img src="https://skillicons.dev/icons?i=laravel,react,svelte,bootstrap" />
 
 <br>
