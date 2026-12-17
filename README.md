@@ -26,11 +26,7 @@ and responsive user interfaces for real-world needs.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,php,js,ts,rust," />
-
-<br>
-
-<img src="https://skillicons.dev/icons?i=html,css,php,js,ts,rust," />
+<img src="https://skillicons.dev/icons?i=html,css,php,js,ts,rust" />
 
 <br>
 
