@@ -26,7 +26,7 @@ and responsive user interfaces for real-world needs.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=php,laravel,js,ts,rust,react,bootstrap,mysql" />
+<img src="https://skillicons.dev/icons?i=php,laravel,js,ts,rust,react,svelte,bootstrap,mysql" />
 
 <br>
 
