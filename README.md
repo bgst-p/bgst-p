@@ -26,10 +26,14 @@ and responsive user interfaces for real-world needs.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=php,laravel,js,ts,rust,react,svelte,bootstrap,mysql" />
+<img src="https://skillicons.dev/icons?i=html,css,php,js,ts,rust," />
 
 <br>
 
-<img src="https://skillicons.dev/icons?i=html,css,git,github,vscode,postman" />
+<img src="https://skillicons.dev/icons?i=laravel,react,svelte,bootstrap" />
+
+<br>
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,mysql" />
 
 </div>
